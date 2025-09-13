@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galletas Fitness</title>
+    <!-- Use Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #374151;
+        }
+        .text-blue { color: #2563eb; }
+        .bg-blue { background-color: #2563eb; }
+        .border-blue { border-color: #2563eb; }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: #2563eb;
+            animation: spin 1s ease infinite;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Main container with responsive padding -->
+    <div class="container mx-auto px-4 py-8 md:px-6 lg:px-8">
+
+        <!-- Header/Navigation Section -->
+        <header class="flex flex-col md:flex-row justify-between items-center py-4 mb-8">
+            <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                <span class="text-3xl font-bold text-blue">Galletas Fitness</span>
+            </div>
+            <nav class="space-x-4">
+                <a href="#cookies" class="text-gray-600 hover:text-blue transition-colors duration-200">Tipos de Galletas</a>
+                <a href="#pricing" class="text-gray-600 hover:text-blue transition-colors duration-200">Precios</a>
+                <a href="#delivery" class="text-gray-600 hover:text-blue transition-colors duration-200">Entrega</a>
+                <a href="#gemini-features" class="text-gray-600 hover:text-blue transition-colors duration-200">✨ Características IA</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue transition-colors duration-200">Contacto</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center mb-12">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                Galletas Caseras
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto mb-6">
+                Deliciosas galletas horneadas en casa con ingredientes de alta calidad para un sabor inigualable. ¡El antojo perfecto para cualquier momento!
+            </p>
+            <a href="#cookies" class="inline-block bg-blue text-white font-semibold py-3 px-6 rounded-full shadow-md hover:bg-opacity-80 transition-colors duration-300">
+                Explorar Sabores
+            </a>
+        </section>
+
+        <!-- Types of Cookies Section -->
+        <section id="cookies" class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8 text-blue">Nuestros Tipos de Galletas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Cookie Card 1 -->
+                <div class="bg-white rounded-lg shadow-md p-6 transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://i.blogs.es/576dcf/galletas-de-chocolate/840_560.jpg" alt="Galleta de Chocolate" class="rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Galleta de Chocolate</h3>
+                    <p class="text-gray-600 text-sm">El clásico favorito. Hechas con trozos de chocolate para un sabor intenso y delicioso.</p>
+                </div>
+
+                <!-- Cookie Card 2 -->
+                <div class="bg-white rounded-lg shadow-md p-6 transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://comedera.com/wp-content/uploads/sites/9/2016/07/galletas-de-vainilla-receta.jpg" alt="Galleta de Vainilla" class="rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Galleta de Vainilla</h3>
+                    <p class="text-gray-600 text-sm">Suaves y aromáticas, hechas con la mejor esencia de vainilla para un sabor delicado.</p>
+                </div>
+
+                <!-- Cookie Card 3 -->
+                <div class="bg-white rounded-lg shadow-md p-6 transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVKcapfsjTmftkgIaoE63be-yt0Lxna7aIvQ&s" alt="Galletas de Colores" class="rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Galletas de Colores</h3>
+                    <p class="text-gray-600 text-sm">un sabor simple pero perfecto, y un espectaculo visual.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center mb-12">
+            <h2 class="text-3xl font-bold text-blue mb-6">Precios</h2>
+            <div class="max-w-md mx-auto">
+                <ul class="text-lg text-gray-700 space-y-4">
+                    <li class="flex justify-between items-center bg-gray-100 rounded-md p-4 shadow-sm">
+                        <span>1 Galleta</span>
+                        <span class="font-bold text-blue">$1</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-100 rounded-md p-4 shadow-sm">
+                        <span>Paquete de 10 Galletas</span>
+                        <span class="font-bold text-blue">$5</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Gemini API Features Section -->
+        <section id="gemini-features" class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center mb-12">
+            <h2 class="text-3xl font-bold text-blue mb-6">Visión de Futuro</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-6">
+                Descubre nuevas ideas para tu negocio de galletas. Usa Gemini para generar recetas y reseñas de clientes.
+            </p>
+
+            <!-- Testimonial Generator -->
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Generador de Reseñas ✨</h3>
+                <button id="testimonialBtn" onclick="generateTestimonial()" class="bg-blue text-white font-semibold py-2 px-4 rounded-full shadow-md hover:bg-opacity-80 transition-colors duration-300 mb-4">
+                    Generar Reseña de Cliente
+                </button>
+                <div id="testimonialResult" class="bg-gray-100 text-gray-800 p-6 rounded-lg text-left italic">
+                    <p>Haz clic en el botón para generar una reseña de cliente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Section -->
+        <section id="delivery" class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center mb-12">
+            <h2 class="text-3xl font-bold text-blue mb-4">Punto de Entrega</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-6">
+                Nuestras galletas se entregan en el siguiente punto de encuentro:
+            </p>
+            <div class="border-4 border-blue rounded-lg p-4 font-semibold text-xl text-gray-800">
+                hacemos entregas en bellas artes, caracas y en el sambil chacao, caracas
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center">
+            <h2 class="text-3xl font-bold text-blue mb-4">Contáctanos</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto mb-6">
+                ¿Tienes alguna pregunta o quieres hacer un pedido especial? Contáctanos a través de nuestras redes sociales.
+            </p>
+            <div class="flex justify-center space-x-6 text-2xl">
+                <a href="https://www.instagram.com/david_7eg/" class="text-gray-600 hover:text-blue transition-colors duration-200">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/juegaeliasboom.guzman/" class="text-gray-600 hover:text-blue transition-colors duration-200">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/584123085910" class="text-gray-600 hover:text-blue transition-colors duration-200">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-6 mt-12 text-gray-500 text-sm">
+            <p>&copy; 2024 Galletas Fitness. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // API key placeholder - Canvas will provide this automatically.
+        const apiKey = ""; 
+
+        // Function to make API call to Gemini
+        async function callGemini(systemPrompt, userQuery) {
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            let response;
+            let retryCount = 0;
+            const maxRetries = 3;
+            const delay = (ms) => new Promise(res => setTimeout(res, ms));
+
+            while (retryCount < maxRetries) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.status === 429) {
+                        retryCount++;
+                        await delay(Math.pow(2, retryCount) * 1000); // Exponential backoff
+                        continue;
+                    }
+
+                    if (!response.ok) {
+                        throw new Error(`API call failed with status: ${response.status}`);
+                    }
+
+                    const result = await response.json();
+                    const text = result?.candidates?.[0]?.content?.parts?.[0]?.text || 'No se pudo generar el contenido.';
+                    return text;
+
+                } catch (error) {
+                    console.error('Error fetching from Gemini API:', error);
+                    return 'Hubo un error al conectar con la IA. Intenta de nuevo más tarde.';
+                }
+            }
+            return 'Demasiados intentos fallidos. Por favor, inténtalo de nuevo más tarde.';
+        }
+
+        // Function to generate a testimonial
+        async function generateTestimonial() {
+            const resultDiv = document.getElementById('testimonialResult');
+            const button = document.getElementById('testimonialBtn');
+
+            // Show a loading spinner and disable the button
+            resultDiv.innerHTML = `<span class="spinner"></span> Generando reseña...`;
+            button.disabled = true;
+
+            const systemPrompt = "Actúa como un cliente muy satisfecho de una tienda de galletas caseras. Escribe un testimonio corto y entusiasta en español sobre las galletas, mencionando lo deliciosas que son y lo bueno que es el servicio.";
+            const userQuery = "Escribe un testimonio positivo para una tienda de galletas llamada Galletas Fitness.";
+
+            const testimonial = await callGemini(systemPrompt, userQuery);
+
+            // Hide the spinner and enable the button
+            resultDiv.innerHTML = testimonial;
+            button.disabled = false;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Nothing to do here since the buttons are already set up to call the functions directly.
+        });
+    </script>
+</body>
+</html>
